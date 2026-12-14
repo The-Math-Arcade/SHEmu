@@ -612,7 +612,7 @@
                     if (!response.ok) throw new Error(`HTTP ${response.status}`);
                     const text = await response.text();
                     displaySource("sample.html", text, new Blob([text]).size);
-                    showMessage("sample.html loaded. Running it downloads about 860 MiB of game assets.");
+                    showMessage("sample.html loaded. Running it downloads about 894 MiB of game assets.");
                 } catch {
                     showMessage("Could not load sample.html. Open SHEmu through the local server and keep sample.html beside index.html.", true);
                 } finally {
@@ -631,7 +631,7 @@
                 previewPanel.hidden = false;
                 fullscreenButton.disabled = false;
                 const status = currentFileName === "sample.html"
-                    ? "Starting sample. It downloads about 860 MiB of game assets from jsDelivr."
+                    ? "Starting sample. It downloads about 894 MiB of game assets."
                     : "Running locally in a sandboxed browser frame.";
                 showMessage(preview.persistentStorageDisabled
                     ? `${status} Persistent game saves are disabled in this sandbox.`
