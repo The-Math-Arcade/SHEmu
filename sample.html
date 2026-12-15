@@ -404,7 +404,7 @@ function reportBootError(context,error){
     ]);
 
     const sc=document.createElement("script");
-    sc.src="Build/hktruffled.loader.js";
+    sc.src="https://cdn.jsdelivr.net/gh/HorizonOfficia/hollow-knight@main/Build/hktruffled.loader.js";
     sc.onerror=()=>reportBootError("Could not load Unity loader",new Error(sc.src));
     sc.onload=()=>{
       const config = {
